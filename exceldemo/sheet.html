@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+    <script src="sheet.js"></script>
+
+    <form onsubmit="addData(event)">
+        NAME- <input type="text" placeholder="enter name here" id="name"><br><br>
+        CLASS- <input type="number" placeholder="enter class here" id="class"><br><br>
+        ROLL NO.- <input type="number" placeholder="enter roll number here" id="roll"><br><br>
+        MARKS- <input type="number" placeholder="enter marks here" id="marks"><br><br>
+        <button type="submit">Add </button>
+    </form>
+
+    <table id="studentTable" style="color: white;">
+        <tr>
+            <th>Name</th>
+            <th>Class</th>
+            <th>Roll no.</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>gopi</td>
+            <td>4A</td>
+            <td>3</td>
+            <td>20</td>
+        </tr>
+        <tr>
+            <td>gopal</td>
+            <td>4A</td>
+            <td>4</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>gaurav</td>
+            <td>4A</td>
+            <td>5</td>
+            <td>23</td>
+        </tr>
+    </table>
+    <button onclick="generateExcel()">Download Excel</button>
+
+</body>
+
+</html>
